@@ -280,15 +280,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Documentation**: [BitLend Nexus Docs](https://docs.bitlend-nexus.io)
 - **Stacks Explorer**: [View Contract](https://explorer.stacks.co)
-- **Community**: [Discord](https://discord.gg/bitlend-nexus)
-- **Twitter**: [@BitLendNexus](https://twitter.com/bitlendnexus)
-
-## ⚠️ Disclaimer
-
-BitLend Nexus is experimental software. Use at your own risk. The protocol has not been audited by third-party security firms. Never invest more than you can afford to lose in decentralized finance protocols.
 
 ---
-
-Built with ❤️ by the BitLend Nexus Team
 
 Empowering decentralized finance through Bitcoin-backed lending
